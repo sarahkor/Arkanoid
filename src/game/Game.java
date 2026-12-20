@@ -149,6 +149,7 @@ public class Game {
      */
     public void run() {
         Sleeper sleeper = new Sleeper();
+        showCountdown(sleeper);
         int framesPerSecond = 60;
         int millisecondsPerFrame = 1000 / framesPerSecond;
         while (true) {
@@ -180,6 +181,23 @@ public class Game {
             }
         }
     }
+
+    private void showCountdown(Sleeper sleeper) {
+        for (int secondsLeft = 3; secondsLeft > 0; secondsLeft--) {
+            DrawSurface surface = gui.getDrawSurface();
+            this.sprites.drawAllOn(surface);
+
+            int centerX = surface.getWidth() / 2;
+            int centerY = surface.getHeight() / 2;
+            surface.setColor(new Color(19, 25, 48));
+            surface.fillCircle(centerX, centerY, 52);
+            surface.setColor(Color.WHITE);
+            surface.drawText(centerX - 18, centerY + 21, Integer.toString(secondsLeft), 64);
+            gui.show(surface);
+            sleeper.sleepFor(1000);
+        }
+    }
+
     /**
      * Generates a random color.
      *

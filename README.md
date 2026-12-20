@@ -2,6 +2,10 @@
 A classic Arkanoid (brick breaker) game implemented in **Java**, built as part of Bar-Ilan University’s **Object-Oriented Programming** course.  
 The project demonstrates OOP design, collision detection, game logic, and event-driven programming using the biuoop library.
 
+<img width="637.6" height="500.8" alt="Screenshot 2026-12-20 at 15 24 24" src="https://github.com/user-attachments/assets/dc7b1ef4-9564-4f22-bd48-842603deb136" />
+
+
+
 ## Features
 
 -  Ball, paddle, and block mechanics  
@@ -24,16 +28,12 @@ The project demonstrates OOP design, collision detection, game logic, and event-
 ### **Option 2: Using Apache Ant (from terminal)**
 
 1. Open your terminal and go to the project folder
-2. Compile the project using Ant:
-   ``` bash
-   ant compile
-   ```
-3. Run the game:
+2. Run the game:
    ``` bash
    ant run
    ```
-4. The game window should open. Use the keyboard arrows to move the paddle and keep the ball in play.
-5. enjoy! 
+3. The game window should open. Use the keyboard arrows to move the paddle and keep the ball in play.
+4. enjoy! 
 
 ## Requirements
 
